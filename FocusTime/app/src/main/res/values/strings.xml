@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusTime</string>
+    <string name="a11y_desc">Cuenta tu tiempo diario en Instagram, TikTok, YouTube y X y bloquea al llegar al límite. No lee el contenido de la pantalla.</string>
+</resources>
